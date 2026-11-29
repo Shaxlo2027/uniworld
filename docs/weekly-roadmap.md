@@ -1,72 +1,93 @@
 # UniWorld — haftalik ko‘rib chiqish va ish rejasi
 
-## 2026-yil 16–22-noyabr: bajarilgan ishlar
+## 2026-yil 23–29-noyabr: holat va baho
 
-19-noyabr kuni \`home-page-2-foundation\` branch’ida 12 ta commit bajarilgan. Natijada yangi bosh sahifa, dizayn tizimi va Campus, Discover, Opportunities, UniWorld Guide hamda Profile sahifalarining dastlabki tuzilmasi yaratildi. Bosh sahifa bo‘limlarga ulandi, mobil menyu va to‘rt tilli bosh sahifa mexanizmi qo‘shildi.
+### GitHub bo‘yicha tekshirilgan holat
 
-### Ushbu haftalik ko‘rib chiqishda qo‘shimcha bajarilgan ishlar
+- `home-page-2-foundation` branch’ida jami 24 ta commit bor.
+- Eng oxirgi commit 2026-yil 22-noyabr kuni yozilgan. 23–29-noyabr oralig‘ida yangi commit qayd etilmagan.
+- Draft Pull Request #1 ochiq qolgan; u `main` branch’iga birlashtirilmagan.
+- Shuning uchun oldingi haftalik rejadagi telefon/kompyuter sinovi, qoraqalpoqcha tahrir va backend tanlovi bajarilgan deb hisoblanmaydi.
 
-- Ichki besh sahifaning matnlari qoraqalpoqcha, o‘zbekcha, inglizcha va mavjud ruscha til uchun tayyorlandi.
-- Til tanlovi brauzerda saqlanadi va sahifalar orasida davom etadi.
-- Campus sahifasiga ishlaydigan qidiruv va kategoriya filtri qo‘shildi.
-- Qidiruv natijasi bo‘lmasa, alohida xabar chiqadi.
-- Guide formasiga bo‘sh savolni tekshirish va mahalliy tasdiq xabari qo‘shildi. Savol AI xizmatiga yuborilmaydi.
-- Profile havolasi bosh sahifa navigatsiyasiga qo‘shildi.
-- Mobil menyu uchun aria holati, Escape tugmasi bilan yopish va fokus ko‘rinishlari yaxshilandi.
-- Bajarilgan ishlar va keyingi reja ushbu hujjatga yozildi.
+### Mavjud ishlaydigan asos
+
+- Bosh sahifa va Campus, Discover, Opportunities, Guide, Profile sahifalari HTML/CSS/JavaScript’da yaratilgan.
+- Ichki sahifalarda qoraqalpoqcha, o‘zbekcha, inglizcha va ruscha til lug‘atlari mavjud.
+- Til tanlovi brauzerda saqlanadi.
+- Campus qidiruvi va kategoriya filtri hozircha uchta statik bo‘lim kartasini filtrlab beradi; u haqiqiy postlar bazasini qidirmaydi.
+- Guide formasi savolni faqat sahifada tayyorlaydi; AI xizmatiga yubormaydi.
+- Haqiqiy akkaunt, post joylash, umumiy izohlar, moderatsiya paneli va AI backend hali ulanmagan.
+
+### Ushbu ko‘rib chiqishda qo‘shilgan ishlar
+
+1. Campus sahifasiga yangi pilot qo‘llanmasi qo‘shildi: talaba loyihasi, kampus tadbiri va talabalar guruhi uchun kerakli ma’lumotlar ko‘rsatiladi.
+2. Xavfsizlik eslatmasi qo‘shildi: maxfiy hujjat, parol, shaxsiy telefon raqami va boshqa insonning suratini ruxsatsiz joylamaslik.
+3. Yangi qo‘llanma qoraqalpoqcha, o‘zbekcha, inglizcha va ruscha lug‘atlarga qo‘shildi.
+4. Campus pilotining ma’lumot maydonlari, moderatsiya bosqichlari va maxfiylik talablari alohida hujjatlashtirildi.
 
 ### Qisqa baho
 
-**Yaxshi:** loyiha Campus-first yo‘nalishini saqlagan holda mustaqil talabalar platformasi sifatida shakllanmoqda. HTML/CSS/JavaScript kodi saqlandi. Til almashtirish va Campus filtrlari endi faqat ko‘rinish emas, amalda ishlaydigan frontend funksiyalaridir.
+**Ijobiy:** Campus endi faqat uchta bo‘lim kartasidan iborat emas; foydalanuvchiga qanday mazmundagi material foydali bo‘lishi va xavfsiz ulashish qoidalari ham tushuntiriladi. Mavjud HTML/CSS/JavaScript tuzilmasi saqlandi.
 
-**Hali bajarilmagan:** brauzerda telefon va kompyuter orqali qo‘lda vizual sinov o‘tkazilmadi. Qoraqalpoqcha matnlarni ona tilida so‘zlashuvchi bilan tekshirish kerak. Haqiqiy Campus postlari, login, profilni saqlash, umumiy izohlar va AI uchun backend hamda ma’lumotlar bazasi hali yo‘q.
+**Cheklovlar:** bu hali statik frontend. Haqiqiy postlar va foydalanuvchilar yo‘q. Brauzerda qo‘lda vizual sinov bajarilgani tasdiqlanmagan. Qoraqalpoqcha matnlar til mutaxassisi tomonidan tekshirilishi kerak. Backend tanlovi yakuniy emas.
 
-## 2026-yil 23–29-noyabr: keyingi hafta rejasi
+## 2026-yil 30-noyabr – 6-dekabr: keyingi hafta rejasi
 
-### 1. Saytni telefon va kompyuterda sinash
-1. Bosh sahifa va beshta ichki sahifani ochish.
-2. Har bir sahifada qoraqalpoqcha, o‘zbekcha, inglizcha va ruscha tillarni navbat bilan tanlash.
-3. Boshqa sahifaga o‘tib, tanlangan til saqlanganini tekshirish.
-4. Telefon ekranida menyu, kartalar va formalarni tekshirish.
-5. Xato topilsa, avval qaysi sahifa va qaysi tilda ekanini yozib, keyin bitta-bitta tuzatish.
+### 1. Campus sahifasini telefon va kompyuterda sinash
+**Vaqt:** 30–45 daqiqa.
 
-**Tayyor bo‘lish mezoni:** asosiy sahifalar telefon va kompyuterda ochiladi, til almashtirish va Campus filtri xatosiz ishlaydi.
+1. `campus.html` sahifasini oching.
+2. Ekran kengligini telefon o‘lchamiga tushiring.
+3. Uchta yo‘nalish kartasi va yangi qo‘llanma bir ustunda to‘g‘ri joylashganini tekshiring.
+4. Qoraqalpoqcha, o‘zbekcha va inglizcha tillarni almashtiring; ruscha tilni ham saqlab tekshiring.
+5. Xatolarni sahifa, til va qurilma bo‘yicha yozib qo‘ying.
 
-### 2. Qoraqalpoqcha matnlarni til jihatdan tekshirish
-1. Campus va menyudagi matnlarni alohida ro‘yxatga olish.
-2. Imlo va tabiiy ifodalarni qoraqalpoq tilini yaxshi biladigan inson bilan ko‘rib chiqish.
-3. Tasdiqlangan tuzatishlarni tarjima lug‘atiga kiritish.
+**Tayyorlik mezoni:** matn kesilmaydi, kartalar ekran tashqarisiga chiqmaydi, til tanlovi saqlanadi.
 
-**Tayyor bo‘lish mezoni:** asosiy interfeys matnlari tushunarli va tabiiy qoraqalpoq tilida bo‘ladi.
+### 2. Qoraqalpoqcha matnlarni tekshirish
+**Vaqt:** 30 daqiqa.
 
-### 3. Campus pilotining aniq qoidalarini tayyorlash
-1. Post maydonlarini belgilash: sarlavha, kategoriya, matn, muallif, sana va ixtiyoriy rasm.
-2. Tadbir maydonlarini belgilash: tashkilotchi, joy, sana, ro‘yxatdan o‘tish havolasi va rasmiy manba.
-3. Postni tekshirish, rad etish va shikoyat qilish tartibini yozish.
-4. Dastlabki pilotda qaysi kontentni qabul qilishni aniqlash.
+1. Campus sarlavhalari, filtrlar va yangi qo‘llanmani o‘qing.
+2. Imlo va tabiiy iboralarni qoraqalpoq tilini yaxshi biladigan inson bilan tekshiring.
+3. Faqat tasdiqlangan o‘zgarishlarni `js/modules-v2.js` fayliga kiriting.
 
-**Tayyor bo‘lish mezoni:** backend yozilishidan oldin Campus uchun ma’lumot modeli va moderatsiya qoidalari tayyor bo‘ladi.
+**Tayyorlik mezoni:** asosiy Campus matnlari tushunarli va tabiiy.
 
-### 4. Backend variantini tanlashga tayyorgarlik
-1. Supabase va Node.js + PostgreSQL variantlarini sodda tilda solishtirish.
-2. Login, profil, postlar va izohlar uchun kerakli ma’lumotlarni ro‘yxatlash.
-3. Har bir variantning xavfsizlik, narx va boshqarish murakkabligini baholash.
-4. Tanlovni foydalanuvchi bilan kelishmasdan ulab yubormaslik.
+### 3. Campus pilotida sinovdan o‘tadigan kontentni tayyorlash
+**Vaqt:** 45 daqiqa.
 
-**Tayyor bo‘lish mezoni:** qaysi backend tanlanishi va nima sababdan tanlanishi haqida qisqa qaror hujjati bo‘ladi.
+1. Haqiqiy talaba loyihasi uchun bitta tavsif tayyorlang.
+2. Haqiqiy tadbir bo‘lsa, tashkilotchi va rasmiy manbani tekshiring.
+3. Talabalar guruhi haqida yozishda shaxsiy telefon raqamlarini kiritmang.
+4. Har bir material uchun muallif roziligi va rasmga foydalanish huquqini tekshiring.
 
-### 5. Xavfsizlik talablarini yozib chiqish
-1. API maxfiy kalitlari faqat serverda saqlanishini belgilash.
-2. Profil ma’lumotlarini faqat egasi ko‘ra olishi va o‘zgartira olishi kerakligini yozish.
-3. Postlar uchun tekshirish, spamdan himoya va shikoyat qilish talablarini belgilash.
-4. Foydalanuvchining fotosurati majburiy bo‘lmasligini saqlash.
+**Tayyorlik mezoni:** backendga kiritish uchun kamida bitta haqiqiy, rozilik olingan sinov materiali tayyor; mavjud bo‘lmasa, soxta material yaratilmadi.
 
-**Tayyor bo‘lish mezoni:** backend ishga tushishidan oldin maxfiylik va xavfsizlik talablari yozma ko‘rinishda bo‘ladi.
+### 4. Backend variantini solishtirish
+**Vaqt:** 45–60 daqiqa.
+
+1. Supabase nima ekanini o‘rganing: tayyor autentifikatsiya, PostgreSQL baza, fayl saqlash va xavfsizlik siyosatlari.
+2. Node.js + PostgreSQL variantida server, login va API’ni alohida boshqarish kerakligini tushuning.
+3. Boshlovchi uchun o‘rnatish va kundalik boshqarish murakkabligini solishtiring.
+4. Dastlabki tavsiya sifatida Supabase’ni ko‘rib chiqing, ammo loyiha yaratish yoki kalitlarni ulashdan oldin qarorni alohida tasdiqlang.
+
+**Tayyorlik mezoni:** backend tanlovi bo‘yicha qisqa asoslangan qaror loyihasi.
+
+### 5. Keyingi kod bosqichiga tayyorgarlik
+**Vaqt:** 30–45 daqiqa.
+
+1. Postlar jadvali uchun `id`, `title`, `body`, `category`, `language`, `author_id`, `status`, `created_at` maydonlarini ko‘rib chiqing.
+2. `status` qiymatlarini `draft`, `pending`, `approved`, `rejected`, `archived` deb belgilang.
+3. Ommaga faqat `approved` postlar ko‘rinishi kerakligini saqlang.
+4. Avval test bazasida ishlash; haqiqiy foydalanuvchi ma’lumotlarini ruxsatsiz yig‘maslik.
+
+**Tayyorlik mezoni:** backend boshlash uchun ma’lumot modeli va xavfsizlik qoidalari tushunarli bo‘ladi.
 
 ## Ishlash tartibi
 
-- Ishni \`home-page-2-foundation\` branch’ida davom ettirish; \`main\` branch’ga ruxsatsiz merge qilmaslik.
-- Har bir kichik o‘zgarishdan keyin brauzerda tekshirish.
-- Yangi boshlovchi uchun vazifalarni bitta fayl va bitta kichik qadamdan bajarish.
-- Haqiqiy ma’lumot, rasm, grant yoki tadbirni faqat tekshirilgan manba bilan qo‘shish.
-- Backend ulanmaguncha login, post joylash, umumiy izohlar va AI ishlayapti deb ko‘rsatmaslik.
+- Barcha o‘zgarishlar `home-page-2-foundation` branch’ida davom ettiriladi.
+- `main` branch’iga foydalanuvchi roziligisiz merge qilinmaydi.
+- Yangi boshlovchi uchun har bir vazifa kichik qadamlar bilan bajariladi.
+- Qoraqalpoqcha, o‘zbekcha va inglizcha birinchi darajali tillar bo‘lib qoladi; mavjud ruscha tarjima ham saqlanadi.
+- Haqiqiy universitet, grant, tadbir va talaba ma’lumotlari tekshirilgan manba hamda rozilik asosida qo‘shiladi.
+- Login, umumiy postlar, izohlar va AI ishlayapti deb backend ulanmaguncha ko‘rsatilmaydi.
