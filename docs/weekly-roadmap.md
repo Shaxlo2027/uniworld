@@ -91,3 +91,76 @@
 - Qoraqalpoqcha, o‘zbekcha va inglizcha birinchi darajali tillar bo‘lib qoladi; mavjud ruscha tarjima ham saqlanadi.
 - Haqiqiy universitet, grant, tadbir va talaba ma’lumotlari tekshirilgan manba hamda rozilik asosida qo‘shiladi.
 - Login, umumiy postlar, izohlar va AI ishlayapti deb backend ulanmaguncha ko‘rsatilmaydi.
+
+
+## 2026-yil 7–13-dekabr: haftalik ko‘rib chiqish
+
+### GitHub holati
+
+- 2026-yil 13-dekabr kuni tekshirilganda, home-page-2-foundation branch’ida ushbu haftaga tegishli yangi commit aniqlanmadi.
+- Draft Pull Request #1 ochiq; main branch’iga merge qilinmagan.
+- Oldingi rejadagi brauzer sinovi, til tekshiruvi, forma prototipi va backend taqqoslash ishlari bajarilgan deb belgilanmaydi.
+- Oldingi bosqichdagi Campus qo‘llanmasi va pilot spetsifikatsiyasi mavjud.
+
+### Qisqa baho
+
+Campus bo‘limining uchta yo‘nalishi, xavfsizlik eslatmasi, to‘rt tilli lug‘at va moderatsiya ma’lumot modeli tayyor. Ammo haqiqiy qurilmalarda sinov, qoraqalpoqcha matnlarni mutaxassis bilan tekshirish, rozilik olingan sinov materiali va backend tanlovi tasdiqlanmagan. Keyingi bosqichda faqat frontend demo forma yaratish maqsadga muvofiq; u serverga ma’lumot yubormasligi aniq ko‘rsatiladi.
+
+## 2026-yil 14–20-dekabr: keyingi hafta rejasi
+
+### 1. Campus sahifasining mahalliy brauzer sinovi
+**Vaqt:** 30 daqiqa.
+1. home-page-2-foundation branch’idan ZIP yuklab oling.
+2. Arxivni ochib, papkani VS Code’da ishga tushiring.
+3. campus.html sahifasini Live Server orqali oching.
+4. Telefon o‘lchamida kartalar, qo‘llanma, menyu va filtrlarni tekshiring.
+5. kaa, uz va en tillarini alohida tekshiring; ru tilini ham saqlang.
+
+**Natija:** xatolar qurilma, til va sahifa bo‘yicha ro‘yxatga olinadi.
+
+### 2. Campus post formasining xavfsiz frontend demosini tayyorlash
+**Vaqt:** 60 daqiqa.
+1. Sarlavha, kategoriya, qisqa mazmun va batafsil matn maydonlarini yarating.
+2. Majburiy maydonlar bo‘sh qolsa, tushunarli xato ko‘rsating.
+3. Yuborilganda faqat sahifada demo tasdiq chiqaring.
+4. Ma’lumot serverga yuborilmasligini ochiq yozing.
+5. Uch asosiy til uchun tarjimalarni qo‘shing va ruscha lug‘atni ham saqlang.
+
+**Natija:** forma brauzerda ishlaydi, lekin real post yaratmaydi.
+
+### 3. Post holatlari va moderatsiya ko‘rinishi
+**Vaqt:** 30–45 daqiqa.
+1. draft, pending, approved va rejected holatlarini demo ma’lumotda ko‘rsating.
+2. Har bir holatga tushunarli yorliq bering.
+3. Faqat approved holati ommaga ko‘rinishi kerakligini tushuntiring.
+4. Haqiqiy xavfsizlik backend siyosatlarida ta’minlanishini hujjatlashtiring.
+
+**Natija:** moderator jarayonining frontend namunasi.
+
+### 4. Til va matn sifatini tekshirish
+**Vaqt:** 30 daqiqa.
+1. Forma yorliqlarini qoraqalpoqcha, o‘zbekcha va inglizcha yozing.
+2. Atamalar barcha sahifalarda bir xil ishlatilishini tekshiring.
+3. Qoraqalpoqcha matnlarni imkon bo‘lsa tilni yaxshi biladigan inson bilan ko‘rib chiqing.
+4. Ruscha tarjimani ham saqlang.
+
+**Natija:** forma barcha to‘rt til lug‘atida bir xil kalitlar bilan ishlaydi.
+
+### 5. Backend qarori uchun qisqa o‘rganish
+**Vaqt:** 45 daqiqa.
+1. Supabase Auth, Database, Storage va Row Level Security tushunchalarini o‘rganing.
+2. Foydalanuvchi faqat o‘z postlarini tahrirlashi kerakligini belgilang.
+3. Moderator huquqlarini oddiy foydalanuvchidan ajrating.
+4. Ulanishdan oldin texnik qaror va maxfiylik talablarini yozing.
+
+**Natija:** Supabase’ni sinov loyihasida boshlash uchun asoslangan qaror; real foydalanuvchi ma’lumotlari ulanmaydi.
+
+## Muhim qoidalar
+
+- Mavjud HTML/CSS/JavaScript arxitekturasi saqlanadi.
+- Barcha yangi o‘zgarishlar home-page-2-foundation branch’ida qilinadi.
+- main branch’iga foydalanuvchi roziligisiz merge qilinmaydi.
+- Campus-first ustuvorligi saqlanadi.
+- Qoraqalpoqcha, o‘zbekcha va inglizcha asosiy tillar; ruscha qo‘shimcha til sifatida saqlanadi.
+- Demo forma serverga ma’lumot yubormaydi.
+- Tekshirilmagan talaba, universitet yoki tadbir ma’lumotlari uydirilmaydi.
