@@ -13,3 +13,10 @@
 .campus-safety-note{display:grid;grid-template-columns:minmax(150px,.35fr) 1fr;gap:16px;margin-top:15px;padding:17px 19px;border-left:3px solid #168d96;border-radius:8px;background:#edf6f5}
 .campus-safety-note strong{font:800 12px Manrope,sans-serif;color:#102b3f}
 @media(max-width:700px){.campus-guide{margin-top:38px;padding:20px}.campus-guide-grid{grid-template-columns:1fr}.campus-safety-note{grid-template-columns:1fr;gap:7px}}
+
+
+/* Campus demo submission form */
+.form-panel>p{font-size:12px;line-height:1.7;color:#647887}
+.form-panel .field{margin-top:6px}
+.form-panel button{min-height:42px}
+@media(max-width:480px){.form-panel{padding:19px}.form-panel button{width:100%}}
