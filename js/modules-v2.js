@@ -27,6 +27,7 @@ const translations = {
     campusGuideCommunityCopy: "Topardıń maqsetin, kimler qosıla alatuǵının hám ashıq baylanıs kanalın túsindiriń. Jeke telefon nomerlerin járiyalamań.",
     campusGuideSafetyTitle: "Qáwipsizlik birinshi orında",
     campusGuideSafetyCopy: "Parol, jeke hújjet, telefon nomeri yamasa basqa adamnıń súwretin ruqsatsız járiyalamań. Keleshektegi materiallar járiyalanıwdan aldın tekseriledi.",
+    campusSubmitEyebrow:"CAMPUS / DEMO", campusSubmitTitle:"Campus postın tayarla", campusDemoNotice:"Demo: bul forma posttı járiyalamaydı hám serverge maǵlıwmat jibermeýdi.", postTitleLabel:"Post ataması", postCategoryLabel:"Kategoriya", postBodyLabel:"Túsindirme", postDemoSubmit:"Demo posttı tekseriw", postDemoInitial:"Qoralama usı bette qaladı hám saqlanbaydı.", postDemoRequired:"Atama hám túsindirme maydanların toltırıń.", postDemoSuccess:"Demo tekseriwden ótti. Post járiyalanǵan joq hám saqlanǵan joq.",
     titleDiscover: "Izlew | UniWorld", metaDiscover: "Universitetler, grantlar hám xalıqaralıq bilim alıw baǵdarları haqqında tekserilgen maǵlıwmatlar.",
     discoverEyebrow: "UNIWORLD / IZLEW", discoverTitle: "Dúnyanı ashıń", discoverIntro: "Universitetler, grantlar hám xalıqaralıq bilim alıw baǵdarların rásmiy derekler hám tekserilgen múddetler menen úyreniń.",
     discoverUniversityMeta: "UNIVERSITETLER", discoverUniversityTitle: "Universitet profilleri",
@@ -83,6 +84,7 @@ const translations = {
     campusGuideCommunityCopy: "Guruh maqsadi, kimlar qo‘shilishi mumkinligi va ochiq aloqa kanalini tushuntiring. Shaxsiy telefon raqamlarini e’lon qilmang.",
     campusGuideSafetyTitle: "Xavfsizlik birinchi o‘rinda",
     campusGuideSafetyCopy: "Parollar, shaxsiy hujjatlar, telefon raqamlari yoki boshqa insonlarning suratlarini ruxsatsiz joylamang. Kelajakdagi materiallar e’lon qilinishidan oldin tekshiriladi.",
+    campusSubmitEyebrow:"KAMPUS / DEMO", campusSubmitTitle:"Kampus posti tayyorlash", campusDemoNotice:"Demo: bu forma postni e’lon qilmaydi va serverga ma’lumot yubormaydi.", postTitleLabel:"Post sarlavhasi", postCategoryLabel:"Kategoriya", postBodyLabel:"Tavsif", postDemoSubmit:"Demo postni tekshirish", postDemoInitial:"Qoralama shu sahifada qoladi va saqlanmaydi.", postDemoRequired:"Sarlavha va tavsif maydonlarini to‘ldiring.", postDemoSuccess:"Demo tekshiruvdan o‘tdi. Post e’lon qilinmadi va saqlanmadi.",
     titleDiscover: "Kashf etish | UniWorld", metaDiscover: "Universitetlar, grantlar va xalqaro ta’lim yo‘nalishlari haqida tekshirilgan ma’lumotlar.",
     discoverEyebrow: "UNIWORLD / KASHF ETISH", discoverTitle: "Dunyoni kashf eting", discoverIntro: "Universitetlar, grantlar va xalqaro ta’lim yo‘nalishlarini rasmiy manbalar hamda tekshirilgan muddatlar asosida o‘rganing.",
     discoverUniversityMeta: "UNIVERSITETLAR", discoverUniversityTitle: "Universitet profillari",
@@ -139,6 +141,7 @@ const translations = {
     campusGuideCommunityCopy: "Explain the group's purpose, who can join and a public contact channel. Do not publish private phone numbers.",
     campusGuideSafetyTitle: "Safety comes first",
     campusGuideSafetyCopy: "Never post passwords, private documents, phone numbers or another person's photo without permission. Future submissions will be reviewed before publication.",
+    campusSubmitEyebrow:"CAMPUS / DEMO", campusSubmitTitle:"Prepare a Campus post", campusDemoNotice:"Demo: this form does not publish a post or send data to a server.", postTitleLabel:"Post title", postCategoryLabel:"Category", postBodyLabel:"Description", postDemoSubmit:"Check demo post", postDemoInitial:"Your draft stays on this page and is not saved.", postDemoRequired:"Please complete the title and description.", postDemoSuccess:"Demo validation passed. The post was not published or saved.",
     titleDiscover: "Discover | UniWorld", metaDiscover: "Verified information about universities, scholarships and international study pathways.",
     discoverEyebrow: "UNIWORLD / DISCOVER", discoverTitle: "Discover the world", discoverIntro: "Explore universities, scholarships and international study pathways through official sources and checked deadlines.",
     discoverUniversityMeta: "UNIVERSITIES", discoverUniversityTitle: "University profiles",
@@ -195,6 +198,7 @@ const translations = {
     campusGuideCommunityCopy: "Расскажите о цели группы, условиях вступления и открытом канале связи. Не публикуйте личные номера телефонов.",
     campusGuideSafetyTitle: "Безопасность прежде всего",
     campusGuideSafetyCopy: "Не публикуйте пароли, личные документы, номера телефонов или фотографии других людей без разрешения. В будущем все материалы будут проверяться перед публикацией.",
+    campusSubmitEyebrow:"КАМПУС / ДЕМО", campusSubmitTitle:"Подготовить публикацию Campus", campusDemoNotice:"Демо: форма не публикует запись и не отправляет данные на сервер.", postTitleLabel:"Заголовок", postCategoryLabel:"Категория", postBodyLabel:"Описание", postDemoSubmit:"Проверить демо-запись", postDemoInitial:"Черновик остаётся на этой странице и не сохраняется.", postDemoRequired:"Заполните заголовок и описание.", postDemoSuccess:"Проверка демо пройдена. Запись не опубликована и не сохранена.",
     titleDiscover: "Обзор | UniWorld", metaDiscover: "Проверенная информация об университетах, стипендиях и международном обучении.",
     discoverEyebrow: "UNIWORLD / ОБЗОР", discoverTitle: "Откройте мир", discoverIntro: "Изучайте университеты, стипендии и международные образовательные направления по официальным источникам и проверенным срокам.",
     discoverUniversityMeta: "УНИВЕРСИТЕТЫ", discoverUniversityTitle: "Профили университетов",
@@ -352,4 +356,24 @@ if (guideForm) {
   });
 
   question.addEventListener("input", () => question.removeAttribute("aria-invalid"));
+}
+
+
+// Campus demo form: validates locally only; no network request or persistence.
+const campusPostForm = document.getElementById("campusPostForm");
+if (campusPostForm) {
+  const titleField = document.getElementById("postTitle");
+  const bodyField = document.getElementById("postBody");
+  const feedback = document.getElementById("campusPostFeedback");
+  campusPostForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const dictionary = translations[currentLanguage];
+    if (!titleField.value.trim() || !bodyField.value.trim()) {
+      feedback.textContent = dictionary.postDemoRequired;
+      if (!titleField.value.trim()) titleField.focus(); else bodyField.focus();
+      return;
+    }
+    feedback.textContent = dictionary.postDemoSuccess;
+    campusPostForm.reset();
+  });
 }
