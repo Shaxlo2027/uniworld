@@ -104,6 +104,23 @@
       </aside>
     </section>
 
+
+    <section class="form-panel" aria-labelledby="campusSubmitTitle">
+      <div class="meta" data-i18n="campusSubmitEyebrow">CAMPUS / DEMO</div>
+      <h2 id="campusSubmitTitle" data-i18n="campusSubmitTitle">Prepare a campus post</h2>
+      <p data-i18n="campusDemoNotice">Demo only: this form does not publish or send data to a server.</p>
+      <form id="campusPostForm" novalidate>
+        <label for="postTitle" data-i18n="postTitleLabel">Post title</label>
+        <input class="field" id="postTitle" name="title" maxlength="100" required>
+        <label for="postCategory" data-i18n="postCategoryLabel">Category</label>
+        <select class="field" id="postCategory" name="category"><option value="projects" data-i18n="catProjects">Projects</option><option value="events" data-i18n="catEvents">Events</option><option value="community" data-i18n="catCommunity">Community</option></select>
+        <label for="postBody" data-i18n="postBodyLabel">Description</label>
+        <textarea class="field" id="postBody" name="body" maxlength="1200" required></textarea>
+        <button type="submit" data-i18n="postDemoSubmit">Check demo post</button>
+        <p id="campusPostFeedback" class="empty-note" role="status" aria-live="polite" data-i18n="postDemoInitial">Your draft stays on this page and is not saved.</p>
+      </form>
+    </section>
+
     <p id="campusNoResults" class="empty-note" aria-live="polite" hidden data-i18n="campusNoResults">No sections match your search. Try another keyword.</p>
     <p class="empty-note" data-i18n="campusNote">This is the Campus foundation preview. No real student posts or event listings have been published yet. Posting, comments, accounts and moderation will be enabled after the backend is ready.</p>
   </main>
