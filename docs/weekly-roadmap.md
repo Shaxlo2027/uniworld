@@ -164,3 +164,36 @@ Campus bo‘limining uchta yo‘nalishi, xavfsizlik eslatmasi, to‘rt tilli lug
 - Qoraqalpoqcha, o‘zbekcha va inglizcha asosiy tillar; ruscha qo‘shimcha til sifatida saqlanadi.
 - Demo forma serverga ma’lumot yubormaydi.
 - Tekshirilmagan talaba, universitet yoki tadbir ma’lumotlari uydirilmaydi.
+
+
+## 2026-yil 14–20-dekabr: haftalik ko‘rib chiqish
+
+### GitHub tekshiruvi
+
+- 7–13-dekabr oralig‘ida oldingi ko‘rib chiqishda yangi kod commitlari qayd etilmagani tasdiqlangan; shu sababli o‘sha davr rejadagi vazifalar bajarilgan deb hisoblanmadi.
+- 20-dekabrda Campus uchun demo post formasi qo‘shildi: sarlavha, kategoriya va tavsif maydonlari mavjud.
+- Forma bo‘sh maydonlarni tekshiradi va demo natijani ko‘rsatadi. Hech qanday server so‘rovi, ma’lumot saqlash yoki post nashri yo‘q.
+- Yangi forma kaa, uz, en va ru tarjima lug‘atlariga kiritildi.
+- HTML, JavaScript va CSS o‘zgarishlari alohida `home-page-2-foundation` branch’iga yozildi; main o‘zgarmadi.
+
+### Qisqa baho
+
+Campus endi post yuborish jarayonini ko‘rsatadigan frontend demo bilan boyidi. Bu foydalanuvchi tajribasini sinashga yordam beradi, ammo haqiqiy postlar, login va moderator tekshiruvi hali backend talab qiladi. Brauzer va haqiqiy qurilmalarda qo‘lda sinov bajarilgani tasdiqlanmagan; kod o‘zgarishlari GitHub’da saqlangan, ammo vizual QA alohida bajarilishi kerak.
+
+### 2026-yil 21–27-dekabr: keyingi hafta rejasi
+
+1. **Forma sinovi (21-dekabr, 30 daqiqa):** Campus sahifasini Live Server’da ochish; bo‘sh sarlavha, bo‘sh tavsif va to‘liq forma holatlarini tekshirish; xato xabari va fokus to‘g‘ri ko‘chishini ko‘rish.
+2. **Mobil ko‘rinish (22-dekabr, 30 daqiqa):** 360px va 390px kenglikda forma, tugma va menyuni tekshirish; gorizontal scroll yoki kesilgan matn bo‘lsa CSS’ni tuzatish.
+3. **Uch til sifati (23-dekabr, 30 daqiqa):** kaa, uz, en tilida forma yorliqlari va xabarlarini ko‘rish; ruscha lug‘atni saqlash; qoraqalpoqcha matnni imkon bo‘lsa til biluvchiga tekshirtirish.
+4. **Post ma’lumot modelini aniqlashtirish (24–25-dekabr, 45 daqiqa):** title, body, category, language, author_id, status, created_at maydonlarini hujjatda ko‘rib chiqish; shaxsiy telefon va hujjatlarni majburiy maydon qilmaslik.
+5. **Backend qaror hujjati (26–27-dekabr, 45 daqiqa):** Supabase Auth, Database, Storage va RLS vazifalarini sodda jadvalga tushirish; loyiha yaratish yoki kalitlarni frontendga qo‘shmasdan, avval xavfsizlik rejasini tayyorlash.
+
+### Tayyorlik mezonlari
+
+- Forma bo‘sh maydonlarda tushunarli xabar beradi.
+- Muvaffaqiyat xabari demo ekanini va ma’lumot saqlanmaganini aniq aytadi.
+- Telefon ekranida forma kesilmaydi.
+- Qoraqalpoqcha, o‘zbekcha va inglizcha matnlar mavjud; ruscha ham saqlanadi.
+- Backendga ulashdan oldin post va moderatsiya huquqlari hujjatlashtiriladi.
+
+Barcha ishlar mavjud HTML/CSS/JavaScript arxitekturasida va alohida branch’da davom etadi. Main’ga foydalanuvchi roziligisiz merge qilinmaydi.
